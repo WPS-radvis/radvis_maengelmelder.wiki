@@ -6,7 +6,7 @@
 
 Dieses Wiki dient als **übersichtliche Projektdokumentation** für das Projekt **RadVIS**. 
 
-Hier werden **fachliche Hintergründe, Begriffe und Architekturübersichten **
+Hier werden **fachliche Hintergründe, Begriffe und Architekturübersichten**
 dokumentiert. Das Wiki richtet sich an:
 - Stakeholder
 - Prüfer:innen
