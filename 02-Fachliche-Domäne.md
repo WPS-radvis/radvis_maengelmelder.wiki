@@ -48,7 +48,9 @@ Bürger:innen nutzen den öffentlichen Bereich von RadVIS, um Mängel an der Fah
 - Beschreibung hinzufügen
 - Ort festlegen
 - Meldung absenden
-- Mitarbeitende
+
+
+- **Mitarbeitende**
 
 Mitarbeitende nutzen den internen Bereich von **RadVIS** zur **Bearbeitung der eingegangenen Meldungen**.
 
