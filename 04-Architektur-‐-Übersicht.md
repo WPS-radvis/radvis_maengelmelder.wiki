@@ -1,6 +1,6 @@
 Diese Seite bietet einen Überblick über die grundlegende Systemarchitektur von RadVIS.
 Detaillierte technische Beschreibungen befinden sich in der Projekt­dokumentation unter
-[/doc/architektur](https://github.com/AlexandraIllner/wps_radvis/tree/main/doc/architektur).
+[/doc/architektur](https://github.com/WPS-radvis/radvis_maengelmelder/tree/main/doc/architektur).
 
 ## Gesamtüberblick
 
@@ -24,7 +24,7 @@ Aufgaben des Frontends:
 
 Details siehe:
 [/doc/architektur/frontend-architektur.md
-](https://github.com/AlexandraIllner/wps_radvis/blob/main/doc/architektur/frontend-architektur.md)
+](https://github.com/WPS-radvis/radvis_maengelmelder/blob/main/doc/architektur/frontend-architektur.md)
 
 ### Backend
 
@@ -37,7 +37,7 @@ Aufgaben des Backends:
 - Bereitstellung von Daten für das Frontend
 
 Details siehe:
-[/doc/architektur/backend-architektur.md](https://github.com/AlexandraIllner/wps_radvis/blob/main/doc/architektur/backend-architektur.md)
+[/doc/architektur/backend-architektur.md](https://github.com/WPS-radvis/radvis_maengelmelder/blob/main/doc/architektur/backend-architektur.md)
 
 
 ### Architekturprinzipien
