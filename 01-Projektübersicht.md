@@ -24,3 +24,14 @@ Meldung von Mängeln an der Fahrradinfrastruktur (z. B. Schlaglöcher, beschädi
 
 - Mitarbeitende (z. B. Straßenverkehrsbehörden)
 Übersicht, Nachverfolgung und strukturierte Weiterverarbeitung der eingegangenen Meldungen
+
+### Mock-Backend & Migration
+
+Zu Beginn des Projekts stand das eigentliche Radvis-System, in das die Anwendung später integriert werden sollte, noch nicht zur Verfügung. Um dennoch mit der Entwicklung starten zu können, wurde zunächst ein Mock-Backend erstellt.
+
+Dieses Mock-Backend stellte die benötigten REST-Endpunkte sowie Beispieldaten bereit und ermöglichte eine unabhängige Entwicklung und das Testen des Frontends, ohne auf das finale System angewiesen zu sein.
+
+Sobald das Radvis-System verfügbar war, wurde das Mock-Backend in ein separates Repository migriert und an die neue Zielarchitektur angepasst.
+
+Das migrierte Mock-Backend befindet sich hier:
+[Mangel im Radvis_System](https://github.com/htw-ws25-wps-project/radvis/tree/main/backend/src/main/java/de/wps/radvis/backend/mangel)
